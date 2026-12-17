@@ -35,3 +35,5 @@ fix_*.py
 inference.py
 plot_reward_curve.py
 reward_curve.png
+.gradio/
+.agent/
